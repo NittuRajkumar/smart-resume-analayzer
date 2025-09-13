@@ -1,0 +1,10 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+sqlalchemy==2.0.21
+pydantic==1.10.9
+pdfminer.six==20221105
+python-dotenv==1.0.0
+requests==2.31.0
+# If you want LangChain + google SDK:
+# langchain==0.0.278
+# google-generativeai==0.17.1
